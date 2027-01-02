@@ -27,3 +27,16 @@ flutter:
     - assets/icons/
     - assets/fonts/
 
+  fonts:
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/baloo2_regular.ttf
+        - asset: assets/fonts/baloo2_medium.ttf
+          weight: 500
+        - asset: assets/fonts/baloo2_semi_bold.ttf
+          weight: 600
+        - asset: assets/fonts/baloo2_bold.ttf
+          weight: 700
+        - asset: assets/fonts/baloo2_extra_bold.ttf
+          weight: 800
+
